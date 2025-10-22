@@ -1,5 +1,5 @@
 {
-  "name": "RN82",
+  "name": "rn82",
   "version": "0.0.1",
   "private": true,
   "scripts": {
@@ -10,9 +10,11 @@
     "test": "jest"
   },
   "dependencies": {
+    "@react-native/new-app-screen": "^0.82.1",
+    "patch-package": "^8.0.1",
     "react": "19.1.1",
     "react-native": "0.82.1",
-    "@react-native/new-app-screen": "0.82.1",
+    "react-native-androw": "^0.0.34",
     "react-native-safe-area-context": "^5.5.2"
   },
   "devDependencies": {
